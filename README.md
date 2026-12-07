@@ -11,7 +11,9 @@
       Experience with heavy development projects
   </p>
 </div>
-  
+
+<a href="https://piijt.github.io/claude-activity-map/"><img src="claude-activity.svg" alt="When I talk to Claude: my Claude Code prompts per hour over the last six months" width="100%"></a>
+
 <details>
     <summary>Employments</summary>
     <div class="project">
