@@ -7,7 +7,7 @@
   <a href="https://github.com/peterhjespersen"><img src="https://img.shields.io/badge/Work_GitHub-f2c94c?style=for-the-badge&labelColor=0b0b10" alt="Work GitHub"></a>
 </p>
 
-Fullstack engineer from Denmark. I like owning a product end to end, from the platform it runs on to the screen it ends up on, and I'm not tied to any one corner of the stack.
+Fullstack engineer from Denmark. I like owning a product end to end.
 
 ### Selected work
 
